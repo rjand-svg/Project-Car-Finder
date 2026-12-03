@@ -4,15 +4,16 @@ Prices are synthetic estimates, NOT verified market values.
 Some historic nameplates and non-US market models are included.
 """
 from dataclasses import dataclass
+
 @dataclass
 class Car:
-    make_and_model:str
-    price:int
-    year:int
-    zero_to_sixty:float
-    country:str
+    Make_and_model: str
+    Price: int
+    Year: int
+    Zero_to_sixty: float
+    Country: str
 
-CARS = [
+CARS: list[Car] = [
     Car('Cadillac DeVille', 14750, 1950, 10.9, 'United States'),
     Car('Chevrolet Suburban', 12250, 1950, 11.2, 'United States'),
     Car('Chrysler New Yorker', 11500, 1950, 12.0, 'United States'),
@@ -4014,3 +4015,4 @@ CARS = [
     Car('Volkswagen Golf', 28000, 2026, 8.7, 'Germany'),
     Car('Volvo S60', 44000, 2026, 7.1, 'Sweden'),
 ]
+
