@@ -22,7 +22,15 @@ def new_state() -> State:
 
 
 def preferences_page(state: State) -> Page:
-    countries = ["Any"] + sorted(set(car.Country for car in CARS))
+    countries = [
+        "Any",
+        "United States",
+        "Germany",
+        "Japan",
+        "United Kingdom",
+        "Italy",
+        "France"
+    ]
 
     return Page(state, [
         Header("Find Your Next Car"),
